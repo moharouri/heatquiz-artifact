@@ -1,0 +1,164 @@
+{
+ "macros": {
+  "grNDistinct": "27,401",
+  "grNAnswers": "71,116",
+  "grPctAccepted": "1\\,\\%",
+  "grPctAcceptedDistinct": "1\\,\\%",
+  "grPctRejected": "99\\,\\%",
+  "grPctRejectedDistinct": "98\\,\\%",
+  "grPctUngraded": "1\\,\\%",
+  "grPctUngradedDistinct": "1\\,\\%",
+  "grNPyEquivalent": "239",
+  "grPctPyEqAccepted": "90\\,\\%",
+  "grPctPyEqUngraded": "9\\,\\%",
+  "grNAcceptedDistinct": "248",
+  "grNPyEqAcceptedN": "215",
+  "grNPyEqUngradedN": "22",
+  "grNPyEqRejectedN": "2",
+  "grNAccNotParsedN": "30",
+  "grNAccOtherN": "3",
+  "grNSynEqNotAccepted": "1",
+  "grNSynPertNotRejected": "5",
+  "grNSymScaledRejectedN": "13",
+  "grNSymScaledUngradedN": "3",
+  "grPctAcceptedPyEq": "87\\,\\%",
+  "grPctAcceptedNotParsed": "12\\,\\%",
+  "grNSynEquivalent": "275",
+  "grNSynPerturbed": "1,339",
+  "grNSynSymbolScaled": "16",
+  "grSynEqAccepted": "99.6\\,\\%",
+  "grSynEqUngraded": "0.4\\,\\%",
+  "grSynEqRejected": "0.0\\,\\%",
+  "grSynPertRejected": "99.6\\,\\%",
+  "grSynPertAccepted": "0.0\\,\\%",
+  "grSynPertUngraded": "0.4\\,\\%",
+  "grSynSymScaledRejected": "81\\,\\%",
+  "grNSynPertAccepted": "0",
+  "grMedianMs": "72",
+  "grPNinetyNineMs": "556",
+  "grNTimeouts": "8",
+  "grPctTimeoutDistinct": "0\\,\\%",
+  "grTimeoutSeconds": "5"
+ },
+ "ungraded_status": {
+  "invalid": 308,
+  "unsupported": 17,
+  "indeterminate": 172
+ },
+ "synthetic_by_kind": {
+  "equivalent:term order": {
+   "n": 81,
+   "accepted": 81,
+   "rejected": 0,
+   "ungraded": 0
+  },
+  "perturbed:Complement error (1 - F)": {
+   "n": 50,
+   "accepted": 0,
+   "rejected": 50,
+   "ungraded": 0
+  },
+  "perturbed:Simple-fraction guess": {
+   "n": 51,
+   "accepted": 0,
+   "rejected": 51,
+   "ungraded": 0
+  },
+  "perturbed:Other numeric value": {
+   "n": 51,
+   "accepted": 0,
+   "rejected": 51,
+   "ungraded": 0
+  },
+  "equivalent:exact decimal": {
+   "n": 10,
+   "accepted": 10,
+   "rejected": 0,
+   "ungraded": 0
+  },
+  "perturbed:Decimal approximation": {
+   "n": 17,
+   "accepted": 0,
+   "rejected": 17,
+   "ungraded": 0
+  },
+  "perturbed:Exponent or power": {
+   "n": 110,
+   "accepted": 0,
+   "rejected": 110,
+   "ungraded": 0
+  },
+  "perturbed:One quantity substituted": {
+   "n": 193,
+   "accepted": 0,
+   "rejected": 193,
+   "ungraded": 0
+  },
+  "equivalent:factor order": {
+   "n": 130,
+   "accepted": 129,
+   "rejected": 0,
+   "ungraded": 1
+  },
+  "perturbed:Extra term(s)": {
+   "n": 287,
+   "accepted": 0,
+   "rejected": 286,
+   "ungraded": 1
+  },
+  "perturbed:Black-body assumption (emissivity omitted)": {
+   "n": 49,
+   "accepted": 0,
+   "rejected": 49,
+   "ungraded": 0
+  },
+  "perturbed:Index (subscript) confusion": {
+   "n": 151,
+   "accepted": 0,
+   "rejected": 147,
+   "ungraded": 4
+  },
+  "perturbed:Sign error": {
+   "n": 168,
+   "accepted": 0,
+   "rejected": 168,
+   "ungraded": 0
+  },
+  "equivalent:numeric scaling": {
+   "n": 27,
+   "accepted": 27,
+   "rejected": 0,
+   "ungraded": 0
+  },
+  "perturbed:Missing term(s)": {
+   "n": 150,
+   "accepted": 0,
+   "rejected": 150,
+   "ungraded": 0
+  },
+  "perturbed:View factor error": {
+   "n": 59,
+   "accepted": 0,
+   "rejected": 59,
+   "ungraded": 0
+  },
+  "equivalent:symbol scaling": {
+   "n": 16,
+   "accepted": 0,
+   "rejected": 13,
+   "ungraded": 3
+  },
+  "equivalent:sides swapped": {
+   "n": 27,
+   "accepted": 27,
+   "rejected": 0,
+   "ungraded": 0
+  },
+  "perturbed:Reflectance and transmittance confused": {
+   "n": 3,
+   "accepted": 0,
+   "rejected": 3,
+   "ungraded": 0
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "per_category": {
+  "Black-body assumption (emissivity omitted)": {
+   "n": 49,
+   "recall": 0.7755102040816326,
+   "precision": 1.0,
+   "not_captured": 0.22448979591836735
+  },
+  "Complement error (1 - F)": {
+   "n": 50,
+   "recall": 1.0,
+   "precision": 1.0,
+   "not_captured": 0.0
+  },
+  "Decimal approximation": {
+   "n": 17,
+   "recall": 1.0,
+   "precision": 1.0,
+   "not_captured": 0.0
+  },
+  "Exponent or power": {
+   "n": 110,
+   "recall": 1.0,
+   "precision": 1.0,
+   "not_captured": 0.0
+  },
+  "Extra term(s)": {
+   "n": 287,
+   "recall": 0.9616724738675958,
+   "precision": 1.0,
+   "not_captured": 0.020905923344947737
+  },
+  "Index (subscript) confusion": {
+   "n": 151,
+   "recall": 0.9470198675496688,
+   "precision": 1.0,
+   "not_captured": 0.0
+  },
+  "Missing term(s)": {
+   "n": 150,
+   "recall": 0.6733333333333333,
+   "precision": 0.926605504587156,
+   "not_captured": 0.013333333333333334
+  },
+  "One quantity substituted": {
+   "n": 193,
+   "recall": 1.0,
+   "precision": 0.9846938775510204,
+   "not_captured": 0.0
+  },
+  "Other numeric value": {
+   "n": 51,
+   "recall": 1.0,
+   "precision": 1.0,
+   "not_captured": 0.0
+  },
+  "Reflectance and transmittance confused": {
+   "n": 3,
+   "recall": 0.0,
+   "precision": null,
+   "not_captured": 0.0
+  },
+  "Sign error": {
+   "n": 168,
+   "recall": 0.9880952380952381,
+   "precision": 1.0,
+   "not_captured": 0.011904761904761904
+  },
+  "Simple-fraction guess": {
+   "n": 51,
+   "recall": 1.0,
+   "precision": 1.0,
+   "not_captured": 0.0
+  },
+  "View factor error": {
+   "n": 59,
+   "recall": 1.0,
+   "precision": 0.5315315315315315,
+   "not_captured": 0.0
+  }
+ },
+ "confusion": {
+  "Black-body assumption (emissivity omitted) -> Black-body assumption (emissivity omitted)": 38,
+  "Black-body assumption (emissivity omitted) -> Other": 11,
+  "Complement error (1 - F) -> Complement error (1 - F)": 50,
+  "Decimal approximation -> Decimal approximation": 17,
+  "Exponent or power -> Exponent or power": 110,
+  "Extra term(s) -> Extra term(s)": 276,
+  "Extra term(s) -> Outside parser grammar": 6,
+  "Extra term(s) -> View factor error": 5,
+  "Index (subscript) confusion -> Index (subscript) confusion": 143,
+  "Index (subscript) confusion -> Missing term(s)": 8,
+  "Missing term(s) -> Missing term(s)": 101,
+  "Missing term(s) -> Outside parser grammar": 2,
+  "Missing term(s) -> View factor error": 47,
+  "One quantity substituted -> One quantity substituted": 193,
+  "Other numeric value -> Other numeric value": 51,
+  "Reflectance and transmittance confused -> One quantity substituted": 3,
+  "Sign error -> Outside parser grammar": 2,
+  "Sign error -> Sign error": 166,
+  "Simple-fraction guess -> Simple-fraction guess": 51,
+  "View factor error -> View factor error": 59
+ }
+}
